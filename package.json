@@ -1,0 +1,19 @@
+{
+  "name": "node-class",
+  "version": "1.0.0",
+  "description": "sectionac",
+  "main": "sectionac.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sajalgt/javascriptpractice.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sajalgt/javascriptpractice/issues"
+  },
+  "homepage": "https://github.com/Sajalgt/javascriptpractice#readme"
+}
